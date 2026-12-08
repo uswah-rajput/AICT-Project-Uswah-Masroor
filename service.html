@@ -1,0 +1,319 @@
+<DOCTYPE! HTML>
+<HEAD> <TITLE> Petals and Pastries-services </title>
+<style>
+/* GENERAL PAGE */
+body {
+    color: #354B63;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+}
+/* Rounded table corners */
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Price colour on hover */
+td:hover {
+    background-color: #E9B6CE;
+    color: #354B63;
+    cursor: pointer;
+}
+/* HEADER */
+header {
+    background-color: #E9B6CE;
+    color: #354B63;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #354B63;
+}
+header p {
+    font-size: 18px;
+    text-align: center;
+}
+/* LOGO */
+.logo-container {
+    text-align: center;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border: 1px solid #354B63;
+    border-radius: 50%;
+}
+/* HEADINGS */
+ h2 {
+    color: #354B63;
+    text-align: center;
+}
+/* PARAGRAPHS */
+p {
+    font-size: 18px;
+    text-align: center;
+}
+.tables-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+/* TABLE DESIGN */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    border: 1px solid #89CFF0;
+    box-shadow: 0 3px 8px rgba(53, 75, 99, 0.12);
+}
+/* TABLE HEADINGS */
+th {
+    background-color: #FFF9F2;
+    color: #354B63;
+    padding: 10px;
+    border: 1px solid #D5EAF5;
+    text-align: center;
+}
+/* TABLE DATA */
+td {
+    color: #354B63;
+    padding: 10px;
+    border: 1px solid #D5EAF5;
+    text-align: center;
+}
+tr:nth-child(even) {
+    background-color: #E9B6CE;
+}
+tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+tbody tr:hover {
+    background-color: #D6F0FF;
+}
+/* LINKS */
+a {
+    color: #354B63;
+    text-decoration: none;
+}
+a:visited {
+    color: #354B63;
+}
+a:hover {
+    color: #559FC5;
+    text-decoration: underline;
+}
+/* GALLERY AND MATERIAL IMAGES */
+.gallery-grid img,
+.materials-grid img {
+    width: 25%;
+    border: 1px solid #89CFF0;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(53, 75, 99, 0.12);
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    padding: 15px 20px;
+    align-items: start;
+}
+
+.gallery-grid figure {
+    margin: 0;
+    text-align: center;
+    background-color: #FFF9F2;
+    border: 1px solid #E9B6CE;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+.gallery-grid figcaption {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #354B63;
+}
+/* IMAGE LAYOUT */
+.gallery-grid,
+.materials-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 15px;
+}
+.deals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 15px 20px;
+    align-items: start;
+}
+
+.deals-grid figure {
+    margin: 0;
+    text-align: center;
+    background-color: #FFF9F2;
+    border: 1px solid #E9B6CE;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.deals-grid figure img {
+    width: 100%;
+    max-width: 170px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.deals-grid figcaption {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #354B63;
+}
+@media (max-width: 700px) {
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* FOOTER */
+footer {
+    background-color: #E9B6CE;
+    color: #354B63;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #354B63;
+}
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    .tables-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+<header> 
+<div class="logo-container">
+<img src="E:\business\canva\Logo.png" class="logo"> 
+</div>
+<p> <i> Petals and Pastries</i> </p>
+</header> 
+<br>
+<h2> Products and Pricing Table </h2>
+<div class="tables-container">
+<table border="2">
+<thead><tr> <th> Cupcake name </th> <th> 1 Piece (PKR) </TH> <th> 6 Piece box (PKR) </TH> <th> 8 Piece box (PKR) </TH> </tr> </thead>
+<tbody> <tr> <th> Mango Paradidse <br> <img src="E:\business\Mango Paradise.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Vanila Cloud <br> <img src="E:\business\Vanilla Cloud.jpeg" width="50"></th> <th> 100 </th> <th> 550 </th> <th> 800 </th> </tr>
+<tr> <th> Peach blossom <br> <img src="E:\business\Peach blossom.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Midnight Chocolate <br> <img src="E:\business\Midnight Chocolate.jpeg" width="50"> </th> <th> 120 </th> <th> 660 </th> <th> 960 </th> </tr>
+<tr> <th> Strawberry Blush <br> <img src="E:\business\Strawberry Blush.jpeg" width="50"> </th> <th> 150 </th> <th> 830 </th> <th> 1,200 </th> </tr>
+<tr> <th> Caramel Dream <br> <img src="E:\business\Caramel Dream.jpeg" width="50"></th> <th> 140 </th> <th> 770 </th> <th> 1,120 </th> </tr>
+<tr> <th> Blueberry Dream<br> <img src="E:\business\Blueberry Dream.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Nutella Choco Haven<br> <img src="E:\business\Nutella Choco heaven.jpeg" width="50"> </th> <th> 200 </th> <th> 1,100 </th> <th> 1,600 </th> </tr>
+<tr> <th> Lemon Sunshine <br> <img src="E:\business\Lemon Sunshine.jpeg" width="50"> </th> <th> 150 </th> <th> 830 </th> <th> 1,200 </th> </tr>
+<tr> <th> Pinepple Paradidse <br> <img src="E:\business\Pineapple paradise.jpeg" width="50"> </th> <th> 160 </th> <th> 890 </th> <th> 1,280 </th> </tr>
+<tr> <th> Rasberry Romance <br> <img src="E:\business\Raspberry romnce.jpeg" width="50"> </th> <th> 190 </th> <th> 1,050 </th> <th> 1,520 </th> </tr>
+<tr> <th> Apple Pie Charm <br> <img src="E:\business\Apple Pie Charm.jpeg" width="50">  </th> <th> 170 </th> <th> 940 </th> <th> 1,360 </th> </tr>
+</tbody>
+</table>
+<table border="2">
+<thead><tr> <th> Flower name </th> <th> 1 Stem (PKR) </TH> <th> 6 Stems (PKR) </TH> <th> 12 Stems (PKR) </TH> </tr> </thead>
+<tbody> <tr> <th> Tulip <br> <img src="E:\business\Tulip.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Local rose <br> <img src="E:\business\Local rose.jpeg" width="50"></th> <th> 100 </th> <th> 550 </th> <th> 800 </th> </tr>
+<tr> <th> Carnation <br> <img src="E:\business\Carnation.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Gerbera <br> <img src="E:\business\Gerbera.jpeg" width="50"> </th> <th> 120 </th> <th> 660 </th> <th> 960 </th> </tr>
+<tr> <th> Chrysanthemum <br> <img src="E:\business\Chrysanthemum.jpeg" width="50"> </th> <th> 150 </th> <th> 830 </th> <th> 1,200 </th> </tr>
+<tr> <th> Gladiolus <br> <img src="E:\business\Gladiolus.jpeg" width="50"></th> <th> 140 </th> <th> 770 </th> <th> 1,120 </th> </tr>
+<tr> <th> Sunflower<br> <img src="E:\business\Sunflower.jpeg" width="50"> </th> <th> 180 </th> <th> 1,000 </th> <th> 1,440 </th> </tr>
+<tr> <th> Lisianthus<br> <img src="E:\business\Lisianthus.jpeg" width="50"> </th> <th> 200 </th> <th> 1,100 </th> <th> 1,600 </th> </tr>
+<tr> <th> Ranunculus <br> <img src="E:\business\Ranunculus.jpeg" width="50"> </th> <th> 150 </th> <th> 830 </th> <th> 1,200 </th> </tr>
+<tr> <th> Anemone <br> <img src="E:\business\Anemone.jpeg" width="50"> </th> <th> 160 </th> <th> 890 </th> <th> 1,280 </th> </tr>
+<tr> <th> Orchid <br> <img src="E:\business\Orchid.jpeg" width="50"> </th> <th> 190 </th> <th> 1,050 </th> <th> 1,520 </th> </tr>
+<tr> <th> Peony <br> <img src="E:\business\Peony.jpeg" width="50">  </th> <th> 170 </th> <th> 940 </th> <th> 1,360 </th> </tr>
+</tbody>
+</table>
+</div>
+<h2> Deals and Combos </h2>
+<div class="deals-grid">
+<figure>
+<img src="E:\business\bloom bonus.jpeg" width="170">
+<figcaption>Bloom Bonus<BR> Buy box of 6 cupcake (any)<br> and get 1 stem of tulip free </figcaption>
+</figure>
+<figure>
+<img src="E:\business\grand bloom bonus.jpeg" width="170">
+<figcaption>Grand Bloom Bonus<BR> Buy 1 stem of peony<br> and get 1 vanila cloud free </figcaption>
+</figure>
+<figure>
+<img src="E:\business\sweet bloom combo.jpeg" width="170">
+<figcaption>Sweet Bloom Combo<br> Buy box of 8 cupcake (any)<br> and get 1 stem of Gladiolus free </figcaption>
+</figure>
+<figure>
+<img src="E:\business\double sweet deal.jpeg" width="170">
+<figcaption>Double Sweet Deal<br>Buy 6 stem of chrysanthemum <br> and get 1 caramel dream cake<br> free</figcaption>
+</figure>
+<figure>
+<img src="E:\business\celebration combo.jpeg" width="170">
+<figcaption>Celebration Combo<br> Buy box of 8 Raspberry<br>Romance cupcake and get<br>1 note card and 1 mango<br>paradise cupcake free </figcaption>
+</figure>
+</div>
+<H2> Gallery </h2>
+<div class="gallery-grid">
+<figure>
+<img src="E:\business\canva\Logo.png">
+<figcaption> Logo </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Flyer.png">
+<figcaption> Flyer </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Sticker 1.png">
+<figcaption> Sticker 1 </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Sticker 2.png">
+<figcaption> Sticker 2 </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Sticker 3.png">
+<figcaption> Sticker 3 </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\1.png">
+<figcaption> Business card-front </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\2.png">
+<figcaption> Business card-back </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Social Media Post.png">
+<figcaption> Social Media Post </figcation>
+</figure>
+<figure>
+<img src="E:\business\canva\Brochure.jpeg">
+<figcaption> Brochure </figcation>
+</figure>
+<figure>
+</div>
+<footer>
+<a href="file:///C:/Users/UA%20LAPTOP/OneDrive/Desktop/word/html/ictbusiness.html"> Index </a>
+<br>
+<a href="file:///C:/Users/UA%20LAPTOP/OneDrive/Desktop/word/html/about%20us.html" > About us </a>
+<br>
+<a href="file:///C:/Users/UA%20LAPTOP/OneDrive/Desktop/word/html/contact.html"> Contact us </a>
+<br> © 2026 Petals and Pastries. All rights reserved. </footer>
+</body>
+</html>
